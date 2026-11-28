@@ -1,0 +1,68 @@
+<div class="post-single-container container">
+  <div class="content-layout">
+    <article class="main-article-wrapper">
+      <header class="article-header">
+        <div class="category-badge-wrap">
+          <span class="category-badge">{{category.name}}</span>
+          <span class="reading-time-badge">⏱ {{page.reading_time_min}} मिनट पढ़ने का समय</span>
+        </div>
+        <h1 class="article-title">{{page.title}}</h1>
+        
+        <div class="article-meta-row">
+          <div class="article-author-info">
+            <span class="author-avatar-circle">SSO</span>
+            <div>
+              <span class="author-name">Editorial Team</span>
+              <span class="publish-date"><time datetime="{{page.published_at}}">वर्ष 2026 गाइड</time></span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      {{#if page.featured_image}}
+      <div class="featured-image-wrapper">
+        <img src="{{page.featured_image}}" alt="{{page.title}}" class="featured-img" loading="eager" width="800" height="450">
+      </div>
+      {{/if}}
+
+      <div class="article-body-content article-content">
+        {{{page.content_html}}}
+      </div>
+
+      <footer class="article-end-footer">
+        <div class="important-portal-note callout callout-info">
+          <h4>💡 महत्वपूर्ण सूचना</h4>
+          <p>राजस्थान SSO से जुड़ी किसी भी समस्या के समाधान के लिए आधिकारिक हेल्पलाइन <strong>0141-5123717</strong> पर संपर्क करें अथवा राजस्थान सरकार के अधिकृत पोर्टल <a href="https://sso.rajasthan.gov.in/" target="_blank" rel="noopener noreferrer">sso.rajasthan.gov.in</a> का अवलोकन करें।</p>
+        </div>
+
+        <div class="article-tags-wrap">
+          <span class="tags-label">टैग्स:</span>
+          {{#each page.tags}}
+          <span class="tag-pill">{{this}}</span>
+          {{/each}}
+        </div>
+      </footer>
+    </article>
+
+    <aside class="sidebar-wrapper">
+      <div class="sidebar-card quick-links-card">
+        <h3 class="sidebar-card-title">त्वरित SSO लिंक 2026</h3>
+        <ul class="sidebar-list">
+          <li><a href="/p/sso-login.html" class="sidebar-link">SSO ID लॉगिन कैसे करें &rarr;</a></li>
+          <li><a href="/2026/02/sso-id-kaise-banaye-2026.html" class="sidebar-link">नया SSO ID रजिस्ट्रेशन &rarr;</a></li>
+          <li><a href="/p/sso-forget-id.html" class="sidebar-link">पासवर्ड / यूजरनेम रिकवरी &rarr;</a></li>
+          <li><a href="/blog/sso-admit-card-download-2026.html" class="sidebar-link">भर्ती परीक्षा एडमिट कार्ड &rarr;</a></li>
+          <li><a href="/blog/link-jan-aadhaar-sso.html" class="sidebar-link">जन आधार e-KYC लिंकिंग &rarr;</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-card official-portal-box">
+        <h3 class="sidebar-card-title">आधिकारिक पोर्टल</h3>
+        <p class="sidebar-text">राजस्थान सरकार सिंगल साइन ऑन (RajSSO) आधिकारिक पोर्टल:</p>
+        <a href="https://sso.rajasthan.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+          sso.rajasthan.gov.in &rarr;
+        </a>
+      </div>
+    </aside>
+  </div>
+</div>
