@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cat-1",
+    "name": "SSO Guides",
+    "slug": "sso-guides",
+    "description": "Step-by-step guides for Rajasthan SSO ID registration and management"
+  },
+  {
+    "id": "cat-2",
+    "name": "Recruitment & Jobs",
+    "slug": "recruitment",
+    "description": "RPSC, RSMSSB, Police, and state government job alerts via SSO"
+  },
+  {
+    "id": "cat-3",
+    "name": "Government Schemes",
+    "slug": "schemes",
+    "description": "Jan Aadhaar, Scholarship, Pension, and welfare schemes"
+  },
+  {
+    "id": "cat-4",
+    "name": "e-Mitra Services",
+    "slug": "emitra",
+    "description": "e-Mitra kiosk utilities, bill payments, and certificate downloads"
+  },
+  {
+    "id": "cat-5",
+    "name": "Portal Updates",
+    "slug": "updates",
+    "description": "Latest notifications, policy updates, and server maintenance news"
+  }
+]

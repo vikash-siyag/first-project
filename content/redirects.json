@@ -1,0 +1,17 @@
+[
+  {
+    "source": "/login",
+    "target": "/p/sso-login.html",
+    "code": 301
+  },
+  {
+    "source": "/register",
+    "target": "/2026/02/sso-id-kaise-banaye-2026.html",
+    "code": 301
+  },
+  {
+    "source": "/forgot",
+    "target": "/p/sso-forget-id.html",
+    "code": 301
+  }
+]

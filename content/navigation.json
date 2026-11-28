@@ -1,0 +1,54 @@
+{
+  "header": [
+    {
+      "title": "होम (Home)",
+      "url": "/"
+    },
+    {
+      "title": "SSO लॉगिन",
+      "url": "/p/sso-login.html"
+    },
+    {
+      "title": "नया रजिस्ट्रेशन",
+      "url": "/2026/02/sso-id-kaise-banaye-2026.html"
+    },
+    {
+      "title": "पासवर्ड भूल गए?",
+      "url": "/p/sso-forget-id.html"
+    },
+    {
+      "title": "भर्ती पोर्टल (Jobs)",
+      "url": "/blog/sso-login-recruitment-portal.html"
+    },
+    {
+      "title": "एडमिट कार्ड 2026",
+      "url": "/blog/sso-admit-card-download-2026.html"
+    },
+    {
+      "title": "ब्लॉग गाइड",
+      "url": "/blog/"
+    }
+  ],
+  "footer": [
+    {
+      "title": "About Us",
+      "url": "/about.html"
+    },
+    {
+      "title": "Contact Us",
+      "url": "/contact.html"
+    },
+    {
+      "title": "Privacy Policy",
+      "url": "/privacy-policy.html"
+    },
+    {
+      "title": "Disclaimer",
+      "url": "/disclaimer.html"
+    },
+    {
+      "title": "Admin Login",
+      "url": "/admin/"
+    }
+  ]
+}
