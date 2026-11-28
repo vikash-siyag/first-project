@@ -1,0 +1,30 @@
+  <!-- Primary Meta Tags -->
+  <title>{{page.seo_title}}</title>
+  <meta name="title" content="{{page.seo_title}}">
+  <meta name="description" content="{{page.meta_description}}">
+  {{#if page.focus_keyword}}
+  <meta name="keywords" content="{{page.focus_keyword}}">
+  {{/if}}
+  <meta name="author" content="Rajasthan SSO Guide Editorial Team">
+  <meta name="robots" content="{{#if page.robots_index}}index{{else}}noindex{{/if}}, {{#if page.robots_follow}}follow{{else}}nofollow{{/if}}, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="{{page.canonical_url}}">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="{{#if is_post}}article{{else}}website{{/if}}">
+  <meta property="og:url" content="{{page.canonical_url}}">
+  <meta property="og:title" content="{{page.seo_title}}">
+  <meta property="og:description" content="{{page.meta_description}}">
+  <meta property="og:site_name" content="{{settings.site_name}}">
+  <meta property="og:image" content="{{#if page.og_image}}{{page.og_image}}{{else}}{{settings.site_url}}/assets/images/og-default.png{{/if}}">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="{{page.canonical_url}}">
+  <meta name="twitter:title" content="{{page.seo_title}}">
+  <meta name="twitter:description" content="{{page.meta_description}}">
+  <meta name="twitter:image" content="{{#if page.og_image}}{{page.og_image}}{{else}}{{settings.site_url}}/assets/images/og-default.png{{/if}}">
+
+  <!-- Favicon & Icons -->
+  <link rel="icon" type="image/svg+xml" href="{{settings.favicon_url}}">
+  <link rel="apple-touch-icon" href="{{settings.favicon_url}}">
+  <meta name="theme-color" content="{{settings.theme_color}}">

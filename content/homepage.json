@@ -1,0 +1,124 @@
+{
+  "title": "Rajasthan Single Sign On (SSO ID) Portal 2026",
+  "meta_title": "SSO ID Login Rajasthan | SSO Registration, Forgot Password & Portal Guide 2026",
+  "meta_description": "Complete 2026 guide for Rajasthan SSO ID Login, New Citizen Registration, Recruitment Portal, Admit Card download, Jan Aadhaar Linking & Forgot Password recovery at sso.rajasthan.gov.in.",
+  "canonical_url": "https://www.rajsso.in/",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "enabled": true,
+      "badge": "★ राजस्थान सरकार SSO पोर्टल गाइड 2026",
+      "heading": "Rajasthan Single Sign On (SSO ID) Portal 2026",
+      "subheading": "राजस्थान सरकार की 100+ जन कल्याणकारी योजनाओं, सरकारी नौकरियों (RPSC / RSMSSB), ई-मित्र एवं छात्रवृत्ति सेवाओं का एक ही डिजिटल पहचान से उपयोग करें।",
+      "primary_btn": {
+        "text": "SSO पोर्टल में लॉगिन करें",
+        "url": "https://sso.rajasthan.gov.in/",
+        "is_external": true
+      },
+      "secondary_btn": {
+        "text": "नया SSO ID बनाएं",
+        "url": "/2026/02/sso-id-kaise-banaye-2026.html",
+        "is_external": false
+      }
+    },
+    {
+      "id": "quick_actions",
+      "type": "quick_actions",
+      "enabled": true,
+      "heading": "त्वरित सेवाएं (Quick Portal Actions)",
+      "items": [
+        {
+          "title": "SSO लॉगिन गाइड",
+          "desc": "आधिकारिक पोर्टल पर सुरक्षित लॉगिन करने का तरीका",
+          "url": "/p/sso-login.html",
+          "icon": "login"
+        },
+        {
+          "title": "नया रजिस्ट्रेशन (Sign Up)",
+          "desc": "जन आधार या गूगल से 5 मिनट में SSO ID बनाएं",
+          "url": "/2026/02/sso-id-kaise-banaye-2026.html",
+          "icon": "user-plus"
+        },
+        {
+          "title": "पासवर्ड रीसेट करें",
+          "desc": "भूले हुए SSO ID और पासवर्ड को तुरंत रिकवर करें",
+          "url": "/p/sso-forget-id.html",
+          "icon": "key"
+        },
+        {
+          "title": "भर्ती एवं एडमिट कार्ड",
+          "desc": "RPSC, RSMSSB CET व अन्य भर्तियों के प्रवेश पत्र",
+          "url": "/blog/sso-admit-card-download-2026.html",
+          "icon": "file-text"
+        }
+      ]
+    },
+    {
+      "id": "popular_services",
+      "type": "services",
+      "enabled": true,
+      "heading": "प्रमुख सरकारी सेवाएं (Government Services on RajSSO)",
+      "subheading": "SSO पोर्टल पर उपलब्ध प्रमुख जन उपयोगी ऐप्स और सेवाएं:",
+      "services": [
+        {
+          "name": "Recruitment Portal (भर्ती पोर्टल)",
+          "desc": "सरकारी नौकरियों के आवेदन एवं एडमिट कार्ड डाउनलोड",
+          "url": "/blog/sso-login-recruitment-portal.html"
+        },
+        {
+          "name": "Jan Aadhaar (जन आधार योजना)",
+          "desc": "जन आधार ई-केवाईसी एवं परिवार विवरण अपडेट",
+          "url": "/blog/link-jan-aadhaar-sso.html"
+        },
+        {
+          "name": "e-Mitra (ई-मित्र ऑनलाइन सेवाएं)",
+          "desc": "जाति, मूल निवास प्रमाण पत्र व बिजली/पानी बिल भुगतान",
+          "url": "/blog/emitra-sso-login-services.html"
+        },
+        {
+          "name": "Scholarship Portal (छात्रवृत्ति)",
+          "desc": "उत्तर मैट्रिक एवं उच्च शिक्षा छात्रवृत्ति आवेदन",
+          "url": "/blog/rajasthan-scholarship-sso.html"
+        }
+      ]
+    },
+    {
+      "id": "latest_guides",
+      "type": "guides",
+      "enabled": true,
+      "heading": "नवीनतम ब्लॉग गाइड एवं अपडेट्स (Latest Guides & News)",
+      "limit": 6
+    },
+    {
+      "id": "faq_section",
+      "type": "faq",
+      "enabled": true,
+      "heading": "अक्सर पूछे जाने वाले प्रश्न (Frequently Asked Questions)",
+      "faqs": [
+        {
+          "q": "राजस्थान SSO ID क्या है और यह क्यों जरूरी है?",
+          "a": "राजस्थान SSO (Single Sign-On) राजस्थान सरकार का एक एकीकृत डिजिटल पहचान पोर्टल है। इसके माध्यम से नागरिक केवल एक यूजरनेम और पासवर्ड से राजस्थान की 100+ सरकारी सेवाओं, ई-मित्र, छात्रवृत्ति, और भर्ती परीक्षाओं के लिए आवेदन कर सकते हैं।"
+        },
+        {
+          "q": "SSO ID बनाने के लिए किन दस्तावेजों की आवश्यकता होती है?",
+          "a": "राजस्थान के निवासियों के लिए जन आधार कार्ड (Jan Aadhaar) सबसे महत्वपूर्ण दस्तावेज है। इसके अलावा गूगल अकाउंट (Gmail ID) या उद्योग रजिस्ट्रेशन नंबर (BRN) से भी पंजीकरण किया जा सकता है।"
+        },
+        {
+          "q": "अगर मैं अपना SSO पासवर्ड या यूजरनेम भूल गया हूँ तो क्या करूं?",
+          "a": "पोर्टल के लॉगिन पेज पर 'Forgot Password' या 'I Forgot my SSOID' विकल्प पर क्लिक करें। अपने पंजीकृत मोबाइल नंबर पर ओटीपी या जन आधार के माध्यम से तुरंत पासवर्ड रीसेट कर सकते हैं।"
+        },
+        {
+          "q": "SSO हेल्पलाइन नंबर और ईमेल आईडी क्या है?",
+          "a": "SSO हेल्पडेस्क टोल-फ्री/फोन नंबर: 0141-5123717, 0141-5153222 है और आधिकारिक ईमेल helpdesk.sso@rajasthan.gov.in है।"
+        }
+      ]
+    },
+    {
+      "id": "disclaimer_banner",
+      "type": "disclaimer",
+      "enabled": true,
+      "text": "अस्वीकरण (Disclaimer): यह वेबसाइट (rajsso.in) केवल एक गैर-सरकारी सूचनात्मक गाइड पोर्टल है। यह राजस्थान सरकार अथवा DoIT&C से संबद्ध नहीं है। आधिकारिक पोर्टल हेतु sso.rajasthan.gov.in पर जाएं।"
+    }
+  ]
+}

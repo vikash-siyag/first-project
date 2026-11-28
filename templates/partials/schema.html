@@ -1,0 +1,73 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{settings.site_url}}/#organization",
+      "name": "Rajasthan SSO Guide",
+      "url": "{{settings.site_url}}/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "{{settings.site_url}}/#logo",
+        "url": "{{settings.site_url}}{{settings.logo_url}}",
+        "caption": "Rajasthan SSO Portal Guide"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{settings.site_url}}/#website",
+      "url": "{{settings.site_url}}/",
+      "name": "{{settings.site_name}}",
+      "description": "{{settings.site_description}}",
+      "publisher": {
+        "@id": "{{settings.site_url}}/#organization"
+      },
+      "inLanguage": "hi"
+    },
+    {{#if is_post}}
+    {
+      "@type": "Article",
+      "@id": "{{page.canonical_url}}/#article",
+      "isPartOf": {
+        "@id": "{{page.canonical_url}}"
+      },
+      "headline": "{{page.title}}",
+      "description": "{{page.meta_description}}",
+      "datePublished": "{{page.published_at}}",
+      "dateModified": "{{page.updated_at}}",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "{{page.canonical_url}}"
+      },
+      "publisher": {
+        "@id": "{{settings.site_url}}/#organization"
+      },
+      "inLanguage": "hi"
+    },
+    {{/if}}
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{page.canonical_url}}/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "होम",
+          "item": "{{settings.site_url}}/"
+        }
+        {{#if breadcrumbs}}
+        {{#each breadcrumbs}}
+        ,{
+          "@type": "ListItem",
+          "position": {{position}},
+          "name": "{{name}}",
+          "item": "{{url}}"
+        }
+        {{/each}}
+        {{/if}}
+      ]
+    }
+  ]
+}
+</script>

@@ -1,0 +1,23 @@
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+  <div class="container">
+    <ol class="breadcrumbs-list" itemscope itemtype="https://schema.org/BreadcrumbList">
+      <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <a href="/" itemprop="item"><span itemprop="name">होम</span></a>
+        <meta itemprop="position" content="1">
+      </li>
+      {{#if breadcrumbs}}
+      {{#each breadcrumbs}}
+      <li class="separator">/</li>
+      <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        {{#if is_last}}
+        <span itemprop="name" aria-current="page">{{name}}</span>
+        {{else}}
+        <a href="{{url}}" itemprop="item"><span itemprop="name">{{name}}</span></a>
+        {{/if}}
+        <meta itemprop="position" content="{{position}}">
+      </li>
+      {{/each}}
+      {{/if}}
+    </ol>
+  </div>
+</nav>
