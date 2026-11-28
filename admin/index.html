@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAJSSO CMS 2.0 - Admin Dashboard</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+
+  <link rel="stylesheet" href="/admin/css/admin.css">
+  <link rel="stylesheet" href="/admin/css/editor.css">
+</head>
+<body>
+
+<div class="app-layout">
+  <!-- Sidebar (20 Modules) -->
+  <aside class="app-sidebar" id="appSidebar">
+    <div class="sidebar-brand">
+      <span class="brand-icon">⚡</span>
+      <span class="brand-title">RAJSSO<span class="brand-badge">CMS 2.0</span></span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-section-title">Core Management</div>
+      <button class="nav-item-btn active" data-module="dashboard">
+        <span class="nav-icon">📊</span> Dashboard
+      </button>
+      <button class="nav-item-btn" data-module="pages">
+        <span class="nav-icon">📄</span> Pages
+      </button>
+      <button class="nav-item-btn" data-module="posts">
+        <span class="nav-icon">📝</span> Blog Posts
+      </button>
+      <button class="nav-item-btn" data-module="categories">
+        <span class="nav-icon">📁</span> Categories
+      </button>
+      <button class="nav-item-btn" data-module="media">
+        <span class="nav-icon">🖼️</span> Media Library
+      </button>
+
+      <div class="nav-section-title">SEO & Automation</div>
+      <button class="nav-item-btn" data-module="seo">
+        <span class="nav-icon">🔎</span> SEO Manager
+      </button>
+      <button class="nav-item-btn" data-module="schema">
+        <span class="nav-icon">🏷️</span> Schema Manager
+      </button>
+      <button class="nav-item-btn" data-module="keywords">
+        <span class="nav-icon">🔑</span> Keyword Manager
+      </button>
+      <button class="nav-item-btn" data-module="internal-links">
+        <span class="nav-icon">🔗</span> Internal Links
+      </button>
+      <button class="nav-item-btn" data-module="navigation">
+        <span class="nav-icon">🧭</span> Navigation Menu
+      </button>
+      <button class="nav-item-btn" data-module="homepage-builder">
+        <span class="nav-icon">🏗️</span> Homepage Builder
+      </button>
+      <button class="nav-item-btn" data-module="redirects">
+        <span class="nav-icon">🔀</span> Redirect Manager
+      </button>
+      <button class="nav-item-btn" data-module="sitemap">
+        <span class="nav-icon">🗺️</span> Sitemap Manager
+      </button>
+      <button class="nav-item-btn" data-module="analytics">
+        <span class="nav-icon">📈</span> Analytics
+      </button>
+
+      <div class="nav-section-title">System & Administration</div>
+      <button class="nav-item-btn" data-module="users">
+        <span class="nav-icon">👥</span> Users & Roles
+      </button>
+      <button class="nav-item-btn" data-module="settings">
+        <span class="nav-icon">⚙️</span> Website Settings
+      </button>
+      <button class="nav-item-btn" data-module="backup">
+        <span class="nav-icon">💾</span> Backup & Restore
+      </button>
+      <button class="nav-item-btn" data-module="logs">
+        <span class="nav-icon">📜</span> Activity Logs
+      </button>
+      <button class="nav-item-btn" data-module="health">
+        <span class="nav-icon">🩺</span> System Health
+      </button>
+      <button class="nav-item-btn" data-module="logout" style="color: var(--danger);">
+        <span class="nav-icon">🚪</span> Logout
+      </button>
+    </nav>
+  </aside>
+
+  <!-- Main Content View -->
+  <main class="app-main">
+    <header class="app-header">
+      <div class="header-left">
+        <button id="mobileSidebarToggle" class="mobile-toggle-btn" aria-label="Toggle Sidebar">☰</button>
+        <span class="page-breadcrumb" id="currentBreadcrumb">Dashboard Overview</span>
+      </div>
+
+      <div class="header-actions">
+        <span id="currentUserBadge" class="status-pill status-published" style="font-size: 0.8rem;">admin (super_admin)</span>
+        <a href="/" target="_blank" class="btn btn-secondary btn-sm">🌐 View Live Website</a>
+        <button id="topPublishBtn" class="btn btn-primary btn-sm">🚀 Publish Website</button>
+      </div>
+    </header>
+
+    <div class="content-body" id="mainViewContainer">
+      <!-- Dynamic Content Rendered by App.js -->
+    </div>
+  </main>
+</div>
+
+<!-- Rich Content Editor Modal -->
+<div class="modal-overlay" id="editorModal">
+  <div class="modal-box" style="max-width: 1100px;">
+    <div class="modal-header">
+      <h3 class="modal-title" id="editorModalTitle">Content Editor</h3>
+      <button class="modal-close-btn" data-modal-close>&times;</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="editor-layout-wrapper">
+        <!-- Main Form & Editor -->
+        <div>
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label">Title (Heading 1)</label>
+              <input type="text" id="contentTitle" class="form-control" placeholder="Enter page or post title...">
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label">URL Slug</label>
+              <input type="text" id="contentSlug" class="form-control" placeholder="e.g. sso-login-guide">
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label">Meta Description</label>
+              <input type="text" id="contentMetaDesc" class="form-control" placeholder="130-160 characters summary for Google search snippet...">
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label">Focus Keyword</label>
+              <input type="text" id="contentFocusKeyword" class="form-control" placeholder="e.g. SSO Login">
+            </div>
+          </div>
+
+          <!-- Editor Toolbar -->
+          <div class="editor-toolbar">
+            <button class="toolbar-btn" data-command="bold" title="Bold"><b>B</b></button>
+            <button class="toolbar-btn" data-command="italic" title="Italic"><i>I</i></button>
+            <button class="toolbar-btn" data-command="underline" title="Underline"><u>U</u></button>
+            <span class="toolbar-separator"></span>
+            <button class="toolbar-btn" data-command="formatBlock" data-value="H2" title="Heading 2">H2</button>
+            <button class="toolbar-btn" data-command="formatBlock" data-value="H3" title="Heading 3">H3</button>
+            <span class="toolbar-separator"></span>
+            <button class="toolbar-btn" data-command="insertUnorderedList" title="Bullet List">• List</button>
+            <button class="toolbar-btn" data-command="insertOrderedList" title="Numbered List">1. List</button>
+            <button class="toolbar-btn" data-command="createLink" title="Insert Link">🔗 Link</button>
+            <span class="toolbar-separator"></span>
+            <button class="toolbar-btn" data-command="insertTable" title="Insert Table">📊 Table</button>
+            <button class="toolbar-btn" data-command="insertCallout" title="Insert Callout Alert">💡 Callout</button>
+            <button class="toolbar-btn" data-command="insertFaq" title="Insert FAQ Accordion">❓ FAQ</button>
+            <button class="toolbar-btn" data-command="insertToc" title="Insert Table of Contents">📑 TOC</button>
+
+            <div class="editor-mode-switch">
+              <button class="mode-btn active" id="modeVisualBtn">Visual</button>
+              <button class="mode-btn" id="modeSourceBtn">HTML Source</button>
+            </div>
+          </div>
+
+          <!-- Visual Canvas -->
+          <div class="visual-editor-content" id="visualEditor" contenteditable="true">
+            <p>Write your content here...</p>
+          </div>
+
+          <!-- Raw HTML Source -->
+          <textarea class="source-editor-content" id="sourceEditor" spellcheck="false"></textarea>
+        </div>
+
+        <!-- Real-Time SEO Sidebar -->
+        <aside class="seo-panel-sidebar">
+          <div class="seo-score-widget">
+            <div class="seo-meter-circle" id="seoScoreMeter" style="--score: 85;">
+              <div class="seo-meter-inner" id="seoScoreVal">85</div>
+            </div>
+            <div class="seo-score-text">
+              <h4>SEO Score</h4>
+              <p>Transparent Rule-Based</p>
+            </div>
+          </div>
+
+          <div>
+            <h4 style="font-size: 0.85rem; margin-bottom: 0.5rem; text-transform: uppercase; color: var(--text-muted);">Audit Checklist</h4>
+            <ul class="seo-rule-list" id="seoRuleList">
+              <!-- Rendered dynamically -->
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn btn-secondary" data-modal-close>Cancel</button>
+      <button class="btn btn-primary" onclick="App.saveEditorContent()">💾 Save Changes</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- Scripts -->
+<script src="/admin/js/api.js"></script>
+<script src="/admin/js/editor.js"></script>
+<script src="/admin/js/app.js"></script>
+
+</body>
+</html>
