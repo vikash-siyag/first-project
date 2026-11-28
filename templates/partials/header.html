@@ -1,0 +1,72 @@
+<header class="site-header" id="top">
+  <div class="top-announcement-bar">
+    <div class="container announcement-content">
+      <span class="announcement-badge">अलर्ट 2026</span>
+      <p class="announcement-text">राजस्थान SSO आईडी एवं CET एडमिट कार्ड / OTR रजिस्ट्रेशन हेतु आधिकारिक पोर्टल sso.rajasthan.gov.in पर विजिट करें।</p>
+      <a href="https://sso.rajasthan.gov.in/" target="_blank" rel="noopener noreferrer" class="announcement-link">पोर्टल लॉगिन &rarr;</a>
+    </div>
+  </div>
+
+  <div class="navbar-wrapper">
+    <div class="container main-navbar">
+      <a href="/" class="brand-link" aria-label="Rajasthan SSO Portal Guide Homepage">
+        <div class="brand-logo-wrap">
+          <img src="{{settings.logo_url}}" alt="Rajasthan SSO Guide Logo" width="44" height="44" class="site-logo">
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">RajSSO<span class="highlight-in">.in</span></span>
+          <span class="brand-tagline">राजस्थान SSO पोर्टल गाइड 2026</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-navigation" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          {{#each navigation.header}}
+          <li><a href="{{url}}" class="nav-link">{{title}}</a></li>
+          {{/each}}
+        </ul>
+      </nav>
+
+      <div class="nav-right-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="डार्क/लाइट मोड बदलें">
+          <span class="theme-icon-light" aria-hidden="true">☀️</span>
+          <span class="theme-icon-dark" aria-hidden="true">🌙</span>
+        </button>
+
+        <a href="https://sso.rajasthan.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm login-btn-top">
+          <span>SSO Login</span>
+          <svg class="external-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+          </svg>
+        </a>
+
+        <button id="mobileMenuToggle" class="mobile-menu-btn" aria-label="Open Mobile Menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobileMenuDrawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-header">
+        <span class="drawer-title">मेन्यू (Navigation)</span>
+        <button id="mobileDrawerClose" class="drawer-close-btn" aria-label="Close Menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-links">
+        {{#each navigation.header}}
+        <li><a href="{{url}}" class="mobile-nav-link">{{title}}</a></li>
+        {{/each}}
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="https://sso.rajasthan.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+          आधिकारिक SSO पोर्टल लॉगिन &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  {{> seo_meta}}
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Core Web Vitals Optimized Stylesheets -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  {{#if settings.enable_ads}}
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{settings.adsense_client}}" crossorigin="anonymous"></script>
+  {{/if}}
+
+  {{#if settings.ga4_id}}
+  <!-- Google Analytics 4 (Async) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{settings.ga4_id}}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{settings.ga4_id}}');
+  </script>
+  {{/if}}
+
+  {{> schema}}
+</head>
+<body class="page-{{page.slug}}">
+  {{> header}}
+
+  {{#unless is_home}}
+  {{> breadcrumbs}}
+  {{/unless}}
+
+  <main id="main-content" class="site-main">
+    {{{content}}}
+  </main>
+
+  {{> footer}}
+
+  <!-- Core Vanilla JavaScript -->
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
