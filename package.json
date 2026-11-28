@@ -1,0 +1,23 @@
+{
+  "name": "rajsso-in-cms",
+  "version": "2.0.0",
+  "description": "RAJSSO CMS 2.0 — Production Static Website & Custom Admin CMS for https://rajsso.in/",
+  "main": "generator/build.js",
+  "scripts": {
+    "build": "node generator/build.js",
+    "lint:seo": "node generator/lib/seo-lint.js",
+    "test": "node generator/build.js && node generator/lib/seo-lint.js",
+    "start": "node dev-server.js",
+    "dev": "node dev-server.js"
+  },
+  "keywords": [
+    "rajsso",
+    "sso-id",
+    "rajasthan",
+    "cms",
+    "ssg",
+    "seo"
+  ],
+  "author": "Rajasthan SSO Guide Editorial Team",
+  "license": "ISC"
+}
