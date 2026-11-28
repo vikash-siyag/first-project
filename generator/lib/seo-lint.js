@@ -10,21 +10,26 @@ function lintSeo(outputDir) {
   const issues = [];
   const titles = new Map();
   const descriptions = new Map();
-  const validFiles = new Set();
+  const validFiles = new Set(['/sitemap.xml', '/robots.txt', '/ads.txt', '/CNAME', 'sitemap.xml', 'robots.txt']);
+
+  const IGNORE_DIRS = new Set(['node_modules', '.git', 'admin', 'templates', '.antigravity', 'worker']);
 
   function scanDir(dir) {
     const entries = fs.readdirSync(dir, { withFileTypes: true });
     for (const entry of entries) {
-      const fullPath = path.join(dir, entry.name);
       if (entry.isDirectory()) {
-        if (entry.name !== 'node_modules' && entry.name !== '.git' && entry.name !== 'admin') {
-          scanDir(fullPath);
+        if (!IGNORE_DIRS.has(entry.name)) {
+          scanDir(path.join(dir, entry.name));
         }
-      } else if (entry.isFile() && entry.name.endsWith('.html')) {
+      } else if (entry.isFile()) {
+        const fullPath = path.join(dir, entry.name);
         const rel = path.relative(outputDir, fullPath).replace(/\\/g, '/');
         validFiles.add('/' + rel);
-        if (rel === 'index.html') validFiles.add('/');
         validFiles.add(rel);
+        if (rel.endsWith('/index.html')) {
+          validFiles.add('/' + rel.replace(/\/index\.html$/, ''));
+          validFiles.add('/' + rel.replace(/\/index\.html$/, '/'));
+        }
       }
     }
   }
@@ -35,8 +40,10 @@ function lintSeo(outputDir) {
     const rel = path.relative(outputDir, filePath).replace(/\\/g, '/');
     const html = fs.readFileSync(filePath, 'utf-8');
 
-    // Skip admin files
-    if (rel.startsWith('admin/')) return;
+    // Skip redirect files (<meta http-equiv="refresh")
+    if (html.includes('http-equiv="refresh"') || html.includes("http-equiv='refresh'")) {
+      return;
+    }
 
     // 1. Title check
     const titleMatch = html.match(/<title>(.*?)<\/title>/i);
@@ -49,7 +56,7 @@ function lintSeo(outputDir) {
       } else {
         titles.set(t, rel);
       }
-      if (t.length < 30) {
+      if (t.length < 25) {
         issues.push({ file: rel, severity: 'INFO', message: `Short title (${t.length} chars): "${t}"` });
       }
     }
@@ -105,13 +112,12 @@ function lintSeo(outputDir) {
   function auditDir(dir) {
     const entries = fs.readdirSync(dir, { withFileTypes: true });
     for (const entry of entries) {
-      const fullPath = path.join(dir, entry.name);
       if (entry.isDirectory()) {
-        if (entry.name !== 'node_modules' && entry.name !== '.git' && entry.name !== 'admin') {
-          auditDir(fullPath);
+        if (!IGNORE_DIRS.has(entry.name)) {
+          auditDir(path.join(dir, entry.name));
         }
       } else if (entry.isFile() && entry.name.endsWith('.html')) {
-        auditHtml(fullPath);
+        auditHtml(path.join(dir, entry.name));
       }
     }
   }

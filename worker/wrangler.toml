@@ -1,0 +1,21 @@
+name = "rajsso-cms-api"
+main = "src/index.js"
+compatibility_date = "2026-11-28"
+
+[vars]
+SITE_URL = "https://www.rajsso.in"
+ENVIRONMENT = "production"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rajsso-db"
+database_id = "your-cloudflare-d1-database-id-here"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "rajsso-media"
+
+# Security Headers & Routes
+[routes]
+pattern = "rajsso.in/api/*"
+zone_name = "rajsso.in"
