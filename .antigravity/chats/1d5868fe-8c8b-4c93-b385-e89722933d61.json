@@ -4,5 +4,18 @@
   "createdAt": "2026-12-06T21:24:59.565Z",
   "filename": "1d5868fe-8c8b-4c93-b385-e89722933d61.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "38c17927-61c9-4856-8eb1-1b88251266cf",
+      "role": "user",
+      "content": "cloudflare se connect kr lo",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T21:25:28.663Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
